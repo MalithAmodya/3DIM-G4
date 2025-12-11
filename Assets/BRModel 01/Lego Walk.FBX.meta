@@ -1,0 +1,231 @@
+fileFormatVersion: 2
+guid: d59a9195c7b26ac42b14fcfabc95cd77
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable: []
+  externalObjects: {}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 3
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations:
+    - serializedVersion: 16
+      name: Take 001
+      takeName: Take 001
+      internalID: 1827226128182048838
+      firstFrame: 0
+      lastFrame: 40
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton:
+    - name: Lego Walk(Clone)
+      parentName: 
+      position: {x: 0.0002197558, y: 0.46391052, z: -0.0012054872}
+      rotation: {x: -6.1232336e-17, y: -6.1232336e-17, z: -6.1232336e-17, w: 1}
+      scale: {x: 9.939702, y: 9.939701, z: 9.939704}
+    - name: legocharacter4_bolt1
+      parentName: Lego Walk(Clone)
+      position: {x: 0.000000028610229, y: -0.0178463, z: 0.000000002561137}
+      rotation: {x: 0.000000067742675, y: 3.272884e-16, z: 3.5527137e-15, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: legocharacter4_botbody1
+      parentName: Lego Walk(Clone)
+      position: {x: 0.000000028610229, y: -0.017846338, z: 0.000000015683472}
+      rotation: {x: 0.000000067742675, y: 3.272884e-16, z: 3.5527137e-15, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: legocharacter4_body1
+      parentName: Lego Walk(Clone)
+      position: {x: -0.0000000049110214, y: 0.007511013, z: 0.0000000017881393}
+      rotation: {x: 0.00000006774269, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: LArm
+      parentName: Lego Walk(Clone)
+      position: {x: -0.015866142, y: 0.017679483, z: -0.00000032663345}
+      rotation: {x: -6.123234e-17, y: 6.123234e-17, z: -6.123234e-17, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: legocharacter4_lhand1
+      parentName: LArm
+      position: {x: 0.00000016412966, y: 0.0000014622644, z: -0.000000802111}
+      rotation: {x: 0.1753923, y: 0.6826733, z: 0.18355216, w: 0.68520314}
+      scale: {x: 1, y: 1, z: 1}
+    - name: legocharacter4_lhand
+      parentName: LArm
+      position: {x: 0.00000016412966, y: 0.0000014622644, z: -0.000000802111}
+      rotation: {x: 0.1753923, y: 0.6826733, z: 0.18355216, w: 0.68520314}
+      scale: {x: 1, y: 1, z: 1}
+    - name: legocharacter4_lhand2
+      parentName: LArm
+      position: {x: 0.00000016412966, y: 0.0000014622644, z: -0.000000802111}
+      rotation: {x: 0.1753923, y: 0.6826733, z: 0.18355216, w: 0.68520314}
+      scale: {x: 1, y: 1, z: 1}
+    - name: lhand15_legocharacter4
+      parentName: LArm
+      position: {x: 0.00000016412966, y: 0.0000014622644, z: -0.000000802111}
+      rotation: {x: 0.1753923, y: 0.6826733, z: 0.18355216, w: 0.68520314}
+      scale: {x: 1, y: 1, z: 1}
+    - name: RArm
+      parentName: Lego Walk(Clone)
+      position: {x: 0.015867718, y: 0.01767799, z: 0.00000029921532}
+      rotation: {x: 0, y: -0, z: -0.000000059604645, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: legocharacter4_rhand
+      parentName: RArm
+      position: {x: -0.0000008308887, y: 0.000005364418, z: 0.0000036462282}
+      rotation: {x: 0.18540108, y: 0.68468535, z: 0.17322221, w: 0.683247}
+      scale: {x: 1, y: 1, z: 0.9999997}
+    - name: legocharacter4_rhand1
+      parentName: RArm
+      position: {x: -0.0000021505355, y: -0.0000018262863, z: -0.000001819436}
+      rotation: {x: 0.18651943, y: 0.68496823, z: 0.17210104, w: 0.6829424}
+      scale: {x: 1.0000007, y: 0.99999976, z: 0.9999999}
+    - name: legocharacter4_rhand2
+      parentName: RArm
+      position: {x: -0.0000008308887, y: 0.000005364418, z: 0.0000036462282}
+      rotation: {x: 0.18540108, y: 0.68468535, z: 0.17322221, w: 0.683247}
+      scale: {x: 1, y: 1, z: 0.9999997}
+    - name: legocharacter4_lhand16
+      parentName: RArm
+      position: {x: -0.0000008308887, y: 0.000005364418, z: 0.0000036462282}
+      rotation: {x: 0.18540108, y: 0.68468535, z: 0.17322221, w: 0.683247}
+      scale: {x: 1, y: 1, z: 0.9999997}
+    - name: Head
+      parentName: Lego Walk(Clone)
+      position: {x: 0.00027078428, y: 0.044687595, z: -0.0008377218}
+      rotation: {x: 4.4408836e-16, y: 0.00000023841858, z: 3.5527135e-15, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: legocharacter4_head1
+      parentName: Head
+      position: {x: 0.0005979486, y: -0.017861543, z: 0.00066150667}
+      rotation: {x: 0.00000008742277, y: -2.2303052e-14, z: -0.00000023841858, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: legocharacter4_hair1
+      parentName: Head
+      position: {x: 0.0005979486, y: -0.017861543, z: 0.00066150667}
+      rotation: {x: -0.0000000754979, y: 0.000000075497894, z: -0.00000004371138, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: legocharacter4_lleg18
+      parentName: Lego Walk(Clone)
+      position: {x: 0.009111255, y: -0.017871082, z: 0.000022113323}
+      rotation: {x: -6.123234e-17, y: 6.123234e-17, z: -6.123234e-17, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: legocharacter4_lleg1
+      parentName: Lego Walk(Clone)
+      position: {x: -0.009102502, y: -0.017845178, z: 0.000022113323}
+      rotation: {x: 0.0059972703, y: 6.0864016e-17, z: -6.159847e-17, w: 0.99998206}
+      scale: {x: 1, y: 1, z: 1}
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 1
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

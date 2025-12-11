@@ -1,0 +1,22 @@
+# Build / binary output
+[Bb]uild/
+[Bb]uilds/
+[Bb]in/
+[Oo]bj/
+
+# Logs / temp / cache
+[Ll]ogs/
+[Tt]emp/
+[Ll]ibrary/
+[Mm]emoryCaptures/
+*.log
+
+# User-specific / generated files
+*.csproj
+*.sln
+*.user
+*.unitypackage
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,167 @@
+fileFormatVersion: 2
+guid: d01bd09d044315242aadfea7e9390335
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable: []
+  externalObjects: {}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 3
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton:
+    - name: BRModel 01(Clone)
+      parentName: 
+      position: {x: 0, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Part.0
+      parentName: BRModel 01(Clone)
+      position: {x: -0, y: 16, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Part.1
+      parentName: BRModel 01(Clone)
+      position: {x: 4, y: 11.2, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Part.2
+      parentName: BRModel 01(Clone)
+      position: {x: -4, y: 11.2, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Part.3
+      parentName: BRModel 01(Clone)
+      position: {x: -0, y: 16, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Part.4
+      parentName: BRModel 01(Clone)
+      position: {x: 6.26493, y: 24.990019, z: -0.00003}
+      rotation: {x: 0.38120013, y: 0.033676002, z: 0.081313744, w: 0.9202937}
+      scale: {x: 1.000002, y: 1.0000014, z: 1.0000072}
+    - name: Part.5
+      parentName: BRModel 01(Clone)
+      position: {x: 10.25898, y: 13.971, z: 3.991}
+      rotation: {x: 0.49850288, y: 0.044078305, z: 0.076254755, w: 0.862402}
+      scale: {x: 0.9999953, y: 0.9999982, z: 0.9999928}
+    - name: Part.6
+      parentName: BRModel 01(Clone)
+      position: {x: -6.265, y: 24.99, z: 3.552749e-15}
+      rotation: {x: 0.38120168, y: -0.033680774, z: -0.08131178, w: 0.9202931}
+      scale: {x: 1.000002, y: 1.0000002, z: 1.0000001}
+    - name: Part.7
+      parentName: BRModel 01(Clone)
+      position: {x: -10.259, y: 13.971, z: 3.991}
+      rotation: {x: 0.49851, y: -0.04405168, z: -0.07618783, w: 0.8624052}
+      scale: {x: 1.0000002, y: 0.99999523, z: 0.9999952}
+    - name: Part.8
+      parentName: BRModel 01(Clone)
+      position: {x: -0, y: 28.8, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Part.9
+      parentName: BRModel 01(Clone)
+      position: {x: -0, y: 38.399998, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Part.10
+      parentName: BRModel 01(Clone)
+      position: {x: 10.06651, y: 15.052, z: 5.89739}
+      rotation: {x: 0.10924824, y: 0.5681432, z: -0.18667477, w: 0.79399663}
+      scale: {x: 0.9999943, y: 0.99999756, z: 0.9999928}
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 1
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 1
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
